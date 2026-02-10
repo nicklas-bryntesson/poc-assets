@@ -28,35 +28,33 @@ GitHub Pages is enabled solely to serve these files with correct MIME types
 <details>
 <summary>Direct URLs (hero-src)</summary>
 
-```
-https://nicklas-bryntesson.github.io/poc-assets/hero-src/mid-1480x986.avif
-https://nicklas-bryntesson.github.io/poc-assets/hero-src/mid-1480x986.jpg
-https://nicklas-bryntesson.github.io/poc-assets/hero-src/mid-1480x986.webp
-https://nicklas-bryntesson.github.io/poc-assets/hero-src/mid-740x500.avif
-https://nicklas-bryntesson.github.io/poc-assets/hero-src/mid-740x500.jpg
-https://nicklas-bryntesson.github.io/poc-assets/hero-src/mid-740x500.webp
-https://nicklas-bryntesson.github.io/poc-assets/hero-src/mobile-380x214.avif
-https://nicklas-bryntesson.github.io/poc-assets/hero-src/mobile-380x214.jpg
-https://nicklas-bryntesson.github.io/poc-assets/hero-src/mobile-380x214.webp
-https://nicklas-bryntesson.github.io/poc-assets/hero-src/mobile-760x428.avif
-https://nicklas-bryntesson.github.io/poc-assets/hero-src/mobile-760x428.jpg
-https://nicklas-bryntesson.github.io/poc-assets/hero-src/mobile-760x428.webp
-https://nicklas-bryntesson.github.io/poc-assets/hero-src/portrait-440x550.avif
-https://nicklas-bryntesson.github.io/poc-assets/hero-src/portrait-440x550.jpg
-https://nicklas-bryntesson.github.io/poc-assets/hero-src/portrait-440x550.webp
-https://nicklas-bryntesson.github.io/poc-assets/hero-src/portrait-880x1100.avif
-https://nicklas-bryntesson.github.io/poc-assets/hero-src/portrait-880x1100.jpg
-https://nicklas-bryntesson.github.io/poc-assets/hero-src/portrait-880x1100.webp
-https://nicklas-bryntesson.github.io/poc-assets/hero-src/wide-1280x720.avif
-https://nicklas-bryntesson.github.io/poc-assets/hero-src/wide-1280x720.jpg
-https://nicklas-bryntesson.github.io/poc-assets/hero-src/wide-1280x720.webp
-https://nicklas-bryntesson.github.io/poc-assets/hero-src/wide-1512x840.avif
-https://nicklas-bryntesson.github.io/poc-assets/hero-src/wide-1512x840.jpg
-https://nicklas-bryntesson.github.io/poc-assets/hero-src/wide-1512x840.webp
-https://nicklas-bryntesson.github.io/poc-assets/hero-src/wide-1728x972.avif
-https://nicklas-bryntesson.github.io/poc-assets/hero-src/wide-1728x972.jpg
-https://nicklas-bryntesson.github.io/poc-assets/hero-src/wide-1728x972.webp
-```
+- `https://nicklas-bryntesson.github.io/poc-assets/hero-src/mid-1480x986.avif`
+- `https://nicklas-bryntesson.github.io/poc-assets/hero-src/mid-1480x986.jpg`
+- `https://nicklas-bryntesson.github.io/poc-assets/hero-src/mid-1480x986.webp`
+- `https://nicklas-bryntesson.github.io/poc-assets/hero-src/mid-740x500.avif`
+- `https://nicklas-bryntesson.github.io/poc-assets/hero-src/mid-740x500.jpg`
+- `https://nicklas-bryntesson.github.io/poc-assets/hero-src/mid-740x500.webp`
+- `https://nicklas-bryntesson.github.io/poc-assets/hero-src/mobile-380x214.avif`
+- `https://nicklas-bryntesson.github.io/poc-assets/hero-src/mobile-380x214.jpg`
+- `https://nicklas-bryntesson.github.io/poc-assets/hero-src/mobile-380x214.webp`
+- `https://nicklas-bryntesson.github.io/poc-assets/hero-src/mobile-760x428.avif`
+- `https://nicklas-bryntesson.github.io/poc-assets/hero-src/mobile-760x428.jpg`
+- `https://nicklas-bryntesson.github.io/poc-assets/hero-src/mobile-760x428.webp`
+- `https://nicklas-bryntesson.github.io/poc-assets/hero-src/portrait-440x550.avif`
+- `https://nicklas-bryntesson.github.io/poc-assets/hero-src/portrait-440x550.jpg`
+- `https://nicklas-bryntesson.github.io/poc-assets/hero-src/portrait-440x550.webp`
+- `https://nicklas-bryntesson.github.io/poc-assets/hero-src/portrait-880x1100.avif`
+- `https://nicklas-bryntesson.github.io/poc-assets/hero-src/portrait-880x1100.jpg`
+- `https://nicklas-bryntesson.github.io/poc-assets/hero-src/portrait-880x1100.webp`
+- `https://nicklas-bryntesson.github.io/poc-assets/hero-src/wide-1280x720.avif`
+- `https://nicklas-bryntesson.github.io/poc-assets/hero-src/wide-1280x720.jpg`
+- `https://nicklas-bryntesson.github.io/poc-assets/hero-src/wide-1280x720.webp`
+- `https://nicklas-bryntesson.github.io/poc-assets/hero-src/wide-1512x840.avif`
+- `https://nicklas-bryntesson.github.io/poc-assets/hero-src/wide-1512x840.jpg`
+- `https://nicklas-bryntesson.github.io/poc-assets/hero-src/wide-1512x840.webp`
+- `https://nicklas-bryntesson.github.io/poc-assets/hero-src/wide-1728x972.avif`
+- `https://nicklas-bryntesson.github.io/poc-assets/hero-src/wide-1728x972.jpg`
+- `https://nicklas-bryntesson.github.io/poc-assets/hero-src/wide-1728x972.webp`
 
 </details>
 
@@ -75,19 +73,17 @@ https://nicklas-bryntesson.github.io/poc-assets/hero-src/wide-1728x972.webp
 <details>
 <summary>Direct URLs (teaser-src)</summary>
 
-```
-https://nicklas-bryntesson.github.io/poc-assets/teaser-src/horizontal-320x320.avif
-https://nicklas-bryntesson.github.io/poc-assets/teaser-src/horizontal-320x320.jpg
-https://nicklas-bryntesson.github.io/poc-assets/teaser-src/horizontal-320x320.webp
-https://nicklas-bryntesson.github.io/poc-assets/teaser-src/horizontal-640x640.avif
-https://nicklas-bryntesson.github.io/poc-assets/teaser-src/horizontal-640x640.jpg
-https://nicklas-bryntesson.github.io/poc-assets/teaser-src/horizontal-640x640.webp
-https://nicklas-bryntesson.github.io/poc-assets/teaser-src/stacked-400x225.avif
-https://nicklas-bryntesson.github.io/poc-assets/teaser-src/stacked-400x225.jpg
-https://nicklas-bryntesson.github.io/poc-assets/teaser-src/stacked-400x225.webp
-https://nicklas-bryntesson.github.io/poc-assets/teaser-src/stacked-800x450.avif
-https://nicklas-bryntesson.github.io/poc-assets/teaser-src/stacked-800x450.jpg
-https://nicklas-bryntesson.github.io/poc-assets/teaser-src/stacked-800x450.webp
-```
+- `https://nicklas-bryntesson.github.io/poc-assets/teaser-src/horizontal-320x320.avif`
+- `https://nicklas-bryntesson.github.io/poc-assets/teaser-src/horizontal-320x320.jpg`
+- `https://nicklas-bryntesson.github.io/poc-assets/teaser-src/horizontal-320x320.webp`
+- `https://nicklas-bryntesson.github.io/poc-assets/teaser-src/horizontal-640x640.avif`
+- `https://nicklas-bryntesson.github.io/poc-assets/teaser-src/horizontal-640x640.jpg`
+- `https://nicklas-bryntesson.github.io/poc-assets/teaser-src/horizontal-640x640.webp`
+- `https://nicklas-bryntesson.github.io/poc-assets/teaser-src/stacked-400x225.avif`
+- `https://nicklas-bryntesson.github.io/poc-assets/teaser-src/stacked-400x225.jpg`
+- `https://nicklas-bryntesson.github.io/poc-assets/teaser-src/stacked-400x225.webp`
+- `https://nicklas-bryntesson.github.io/poc-assets/teaser-src/stacked-800x450.avif`
+- `https://nicklas-bryntesson.github.io/poc-assets/teaser-src/stacked-800x450.jpg`
+- `https://nicklas-bryntesson.github.io/poc-assets/teaser-src/stacked-800x450.webp`
 
 </details>
