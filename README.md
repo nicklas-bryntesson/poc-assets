@@ -1,8 +1,19 @@
-This repository contains image assets only.
+This repository contains curated media assets for POCs and experiments.
 GitHub Pages is enabled solely to serve these files with correct MIME types
 (e.g. AVIF) for demos and experiments.
 
 **Base URL:** https://nicklas-bryntesson.github.io/poc-assets/
+
+## Layout
+
+- **`hero-src/`, `teaser-src/`** — responsive image sets (`avif`/`jpg`/`webp`).
+  Each image has its dimensions **burned into the picture as text**, so you can
+  visually confirm in a browser *which* `srcset` candidate was actually loaded
+  at a given viewport — a deliberate, aggressive way to observe real-world
+  `srcset`/`sizes` resolution.
+- **`video-src/`** — reusable background video clips (`mp4`/`webm` + `jpg` poster).
+  These do **not** carry burned-in labels; they serve a different purpose and are
+  kept separate from the instrumented image sets.
 
 ---
 
@@ -85,5 +96,23 @@ GitHub Pages is enabled solely to serve these files with correct MIME types
 - `https://nicklas-bryntesson.github.io/poc-assets/teaser-src/stacked-800x450.avif`
 - `https://nicklas-bryntesson.github.io/poc-assets/teaser-src/stacked-800x450.jpg`
 - `https://nicklas-bryntesson.github.io/poc-assets/teaser-src/stacked-800x450.webp`
+
+</details>
+
+---
+
+## Video (video-src)
+
+Reusable background clips. No burned-in labels — unlike the image sets, these are
+not srcset test instruments.
+
+- [multicolored-background-1280x720.mp4](video-src/multicolored-background-1280x720.mp4) · [multicolored-background-1280x720.webm](video-src/multicolored-background-1280x720.webm) · [multicolored-background-1280x720.jpg](video-src/multicolored-background-1280x720.jpg) (poster)
+
+<details>
+<summary>Direct URLs (video-src)</summary>
+
+- `https://nicklas-bryntesson.github.io/poc-assets/video-src/multicolored-background-1280x720.mp4`
+- `https://nicklas-bryntesson.github.io/poc-assets/video-src/multicolored-background-1280x720.webm`
+- `https://nicklas-bryntesson.github.io/poc-assets/video-src/multicolored-background-1280x720.jpg`
 
 </details>
